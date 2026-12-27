@@ -1,0 +1,32 @@
+[
+  {
+    "id": "clip_horizon",
+    "title": "Horizon Drift",
+    "thumbnail": "local://thumb_horizon",
+    "video": "local://clip_horizon.mp4",
+    "category": "Sci-Fi",
+    "description": "Sample public-domain test clip #1 generated locally on device for offline H.264 playback, seeking, subtitles, and resume verification.",
+    "year": "1968",
+    "source": "Local Sample (GlassTV)"
+  },
+  {
+    "id": "clip_night_reel",
+    "title": "Midnight Reel",
+    "thumbnail": "local://thumb_night",
+    "video": "local://clip_night_reel.mp4",
+    "category": "Noir",
+    "description": "Sample public-domain test clip #2 generated locally on device. Test pausing mid-way, exiting with Back, and resuming from the saved timestamp.",
+    "year": "1959",
+    "source": "Local Sample (GlassTV)"
+  },
+  {
+    "id": "clip_starlight",
+    "title": "Starlight Express",
+    "thumbnail": "local://thumb_starlight",
+    "video": "local://clip_starlight.mp4",
+    "category": "Comedy",
+    "description": "Sample public-domain test clip #3 generated locally on device. Supports smooth seeking, subtitle toggle, and Sharp/Smooth casting.",
+    "year": "1940",
+    "source": "Local Sample (GlassTV)"
+  }
+]
